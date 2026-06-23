@@ -1,0 +1,6 @@
+{
+  "name": "Tokyo Cosplay Photography Portfolio",
+  "description": "A premium, Tokyo-inspired high-fidelity digital portfolio and interactive booking system for professional cosplay photographers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
